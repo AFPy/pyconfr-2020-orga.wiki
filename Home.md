@@ -13,7 +13,7 @@
 
 ## Août
 
-- [x] Appel à proposition de présentations et ateliers
+- [ ] Appel à proposition de présentations et ateliers
 - [ ] Choix du nombre et des propriétés des stands pour les sponsors
 - [ ] Appel à sponsors
 - [ ] Choisir les goodies (gobelets, t-shirts, tours de cou, stickers, etc.)
