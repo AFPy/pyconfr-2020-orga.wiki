@@ -6,66 +6,65 @@
 ## Juillet
 
 - [ ] Site
-  - [ ] Logo + charte graphique
-  - [ ] Mise à jour la carte
-  - [ ] Mise à jour le contenu
-  - [ ] Publication du site
+  - [ ] Logo + charte graphique [Annabelle]
+  - [ ] Mise à jour du contenu [Julien S]
+  - [ ] Publication du site [Julien P]
 
 ## Août
 
-- [ ] Appel à proposition de présentations et ateliers
-- [ ] Choix du nombre et des propriétés des stands pour les sponsors
-- [ ] Appel à sponsors
-- [ ] Choisir les goodies (gobelets, t-shirts, tours de cou, stickers, etc.)
-- [ ] Contacter Linux Mag (ou pas)
-- [ ] Déterminer le budget et les conditions de bourses
+- [ ] Choix du nombre et des détails des stands pour les sponsors [Jeff]
+- [ ] Appel à sponsors [Julien P, Jules]
+- [ ] Choisir les goodies (gobelets, t-shirts, tours de cou, stickers, etc.) [Jeff]
+- [ ] Contacter Linux Mag (ou pas) [Julien S]
+- [ ] Déterminer le budget et les conditions de bourses [Guillaume]
 
 ## Septembre
 
-- [ ] Appel à contribution
-- [ ] Communication locale
-- [ ] Communication nationale
-- [ ] Contacter les associations locales d'étudiants
-- [ ] Contacter PyLadies
-- [ ] Contacter la PSF pour sponsoring
+- [ ] Décider si on fait PyConFR pour de vrai :) [Marc]
+- [ ] Appel à proposition de présentations et ateliers [?]
+- [ ] Communication locale [Jeff]
+- [ ] Communication nationale [Marc]
+- [ ] Contacter les associations locales d'étudiants [Jeff]
+- [ ] Contacter PyLadies [Jeff]
+- [ ] Contacter la PSF pour sponsoring [Julien P, Jules]
 - [ ] Keynotes
-  - [ ] Lister les conférencier.e.s
-  - [ ] Choisir les conférencier.e.s
-  - [ ] Contacter les conférencier.e.s
+  - [ ] Lister les conférencier.e.s [?]
+  - [ ] Choisir les conférencier.e.s [?]
+  - [ ] Contacter les conférencier.e.s [?]
 - [ ] Repas de samedi soir
-  - [ ] Choisir le lieu
-  - [ ] Choisir le traiteur
+  - [ ] Choisir le lieu [Jeff]
+  - [ ] Choisir le traiteur [Jeff]
 - [ ] Captation et transcription
-  - [ ] Choisir le prestataire pour la captation
-  - [ ] Choisir le prestataire (ou pas) pour la transcription
+  - [ ] Choisir le prestataire pour la captation [Jeff]
+  - [ ] Choisir le prestataire (ou pas) pour la transcription [Jeff]
 
 ## Début octobre
 
 - [ ] Inscriptions
-  - [ ] Ouvrir les inscriptions
-  - [ ] Communiquer sur l'ouverture
-- [ ] Organiser la livraison et le stockage pour l'AFPy
-- [ ] Organiser la livraison et le stockage pour les sponsors
-- [ ] Déterminer le matériel électrique disponible et manquant sur place
-- [ ] Choisir les foodtrucks des midis pour le samedi et dimanche
+  - [ ] Ouvrir les inscriptions [Guillaume]
+  - [ ] Communiquer sur l'ouverture [Marc]
+- [ ] Organiser la livraison et le stockage pour l'AFPy [Jeff]
+- [ ] Organiser la livraison et le stockage pour les sponsors [Jeff]
+- [ ] Déterminer le matériel électrique disponible et manquant sur place [Jeff]
+- [ ] Choisir les foodtrucks des midis pour le samedi et dimanche [Jeff]
 - [ ] Conférences
-  - [ ] Voter pour les conférences
-  - [ ] Choisir les conférences
-  - [ ] Faire le programme
-  - [ ] Contacter les conférenciers
+  - [ ] Voter pour les conférences [CD]
+  - [ ] Choisir les conférences [CD]
+  - [ ] Faire le programme [Jeff]
+  - [ ] Contacter les conférenciers [Jeff]
 - [ ] Affiches
-  - [ ] Faire les affiches
-  - [ ] Imprimer les affiches
-  - [ ] Poser les affiches
-- [ ] Choisir le petit-déjeuner
-- [ ] Acheter les goodies
-- [ ] Mettre la publicité sur Read the Docs
-- [ ] Communiquer sur la nécessité d'adhérer avant le 15 octobre pour voter à l'assemblée générale
-- [ ] Envoyer la convocation à l'assemblée générale le 15 octobre
+  - [ ] Faire les affiches [Annabelle]
+  - [ ] Imprimer les affiches [Jeff]
+  - [ ] Poser les affiches [Jeff]
+- [ ] Choisir le petit-déjeuner [Jeff]
+- [ ] Acheter les goodies [Jeff]
+- [ ] Mettre la publicité sur Read the Docs [Julien P]
+- [ ] Communiquer sur la nécessité d'adhérer avant le 15 octobre pour voter à l'assemblée générale [Marc]
+- [ ] Envoyer la convocation à l'assemblée générale le 15 octobre [Marc]
 
 ## Du 20 au 30 octobre
 
-- [ ] Organiser la logistique avec l'université [Marc]
+- [ ] Organiser la logistique avec l'université
 - [ ] Organiser la logistique avec les foodtrucks
 - [ ] Organiser la logistique avec les sponsors pour les stands
 - [ ] Organiser le réseau
@@ -88,8 +87,8 @@
   - [ ] Ne pas manger
   - [ ] Fléchage interne
   - [ ] Fléchage externe
-  - [ ] Badges [Jules]
-  - [ ] Affiches [Jules]
+  - [ ] Badges
+  - [ ] Affiches
   - [ ] Plannings par salle
   - [ ] Liste des adhérents
   - [ ] Documents de l'assemblée générale
