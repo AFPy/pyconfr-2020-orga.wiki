@@ -7,7 +7,7 @@
 
 - [x] Site
   - [x] Logo + charte graphique [Annabelle]
-  - [ ] Style
+  - [ ] Style [Annabelle]
   - [ ] Mise à jour du contenu [Julien S]
   - [ ] Publication du site [Julien P]
 
