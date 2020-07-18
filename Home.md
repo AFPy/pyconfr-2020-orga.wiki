@@ -8,7 +8,7 @@
 - [x] Site
   - [x] Logo + charte graphique [Annabelle]
   - [ ] Style [Annabelle]
-  - [ ] Mise à jour du contenu [Julien S]
+  - [x] Mise à jour du contenu [Julien S]
   - [ ] Publication du site [Julien P]
 
 ## Août
