@@ -38,6 +38,9 @@
 - [ ] Captation et transcription
   - [ ] Choisir le prestataire pour la captation [Jeff]
   - [ ] Choisir le prestataire (ou pas) pour la transcription [Jeff]
+- [ ] Conférences
+  - [ ] Mettre en place PonyConf [JulienP]
+  - [ ] Configurer les salles et les crénaux [Guillaume]
 
 ## Début octobre
 
@@ -51,8 +54,8 @@
 - [ ] Conférences
   - [ ] Voter pour les conférences [CD]
   - [ ] Choisir les conférences [CD]
-  - [ ] Faire le programme [Jeff]
-  - [ ] Contacter les conférenciers [Jeff]
+  - [ ] Faire le programme [Jeff, Marc, Guillaume]
+  - [ ] Contacter les conférenciers [Jeff, Marc, Guillaume]
 - [ ] Affiches
   - [ ] Faire les affiches [Annabelle]
   - [ ] Imprimer les affiches [Jeff]
